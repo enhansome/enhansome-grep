@@ -19,7 +19,7 @@
             "open_issues": 82,
             "owner": "phiresky",
             "repo": "ripgrep-all",
-            "stars": 9949,
+            "stars": 9951,
             "topics": []
           },
           "first_seen": "2026-08-28T04:20:45.224Z"
@@ -342,7 +342,7 @@
             "id": 24975261,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-26T19:51:39Z",
+            "last_commit": "2026-11-28T22:46:05Z",
             "open_issues": 10,
             "owner": "dnGrep",
             "repo": "dnGrep",
@@ -409,7 +409,7 @@
             "open_issues": 159,
             "owner": "beyondgrep",
             "repo": "ack3",
-            "stars": 837,
+            "stars": 838,
             "topics": [
               "ack",
               "cli",
@@ -523,10 +523,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 82,
+            "open_issues": 84,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70391,
+            "stars": 70436,
             "topics": [
               "cli",
               "command-line",
@@ -694,10 +694,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 82,
+            "open_issues": 84,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70391,
+            "stars": 70436,
             "topics": [
               "cli",
               "command-line",
@@ -743,7 +743,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:36:03.135Z",
+    "last_updated": "2026-11-29T01:11:42.802Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of GREP modifications and alternatives for a variety of purposes",
