@@ -19,7 +19,7 @@
             "open_issues": 82,
             "owner": "phiresky",
             "repo": "ripgrep-all",
-            "stars": 9958,
+            "stars": 9960,
             "topics": []
           },
           "first_seen": "2026-08-28T04:20:45.224Z"
@@ -342,11 +342,11 @@
             "id": 24975261,
             "language": "C#",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T22:46:05Z",
+            "last_commit": "2026-12-02T15:58:24Z",
             "open_issues": 10,
             "owner": "dnGrep",
             "repo": "dnGrep",
-            "stars": 2255,
+            "stars": 2254,
             "topics": []
           },
           "first_seen": "2026-08-28T04:20:45.224Z"
@@ -432,10 +432,10 @@
             "language": "C",
             "license": "Apache-2.0",
             "last_commit": "2024-06-16T19:37:41Z",
-            "open_issues": 564,
+            "open_issues": 563,
             "owner": "ggreer",
             "repo": "the_silver_searcher",
-            "stars": 27121,
+            "stars": 27122,
             "topics": [
               "ag",
               "c",
@@ -523,10 +523,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 87,
+            "open_issues": 88,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70594,
+            "stars": 70676,
             "topics": [
               "cli",
               "command-line",
@@ -694,10 +694,10 @@
             "language": "Rust",
             "license": "Unlicense",
             "last_commit": "2026-11-24T14:57:01Z",
-            "open_issues": 87,
+            "open_issues": 88,
             "owner": "BurntSushi",
             "repo": "ripgrep",
-            "stars": 70594,
+            "stars": 70676,
             "topics": [
               "cli",
               "command-line",
@@ -743,7 +743,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:20:52.330Z",
+    "last_updated": "2026-12-02T16:02:30.353Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of GREP modifications and alternatives for a variety of purposes",
